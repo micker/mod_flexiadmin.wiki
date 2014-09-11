@@ -5,16 +5,16 @@ Admin module for flexicontent (joomla j3 only)
 `Think to publish it in cpanel position after installation.`
 
 ## Action button to view management by tabs :
-*manage item
-*manage categorie
-*manage field
-*manage tags
-*manage type
-*manage file
-*manage stats
-*manage author
-*manage group
-*manage index view
+* manage item
+* manage categorie
+* manage field
+* manage tags
+* manage type
+* manage file
+* manage stats
+* manage author
+* manage group
+* manage index view
 
 ## Custom Action button link generation
 * adding "type button" (you can add 10 button with specific type and specific category)
