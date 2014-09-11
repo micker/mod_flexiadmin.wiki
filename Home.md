@@ -29,5 +29,5 @@ Admin module for flexicontent (joomla j3 only)
 * user item list
 
 ## Custom Block list of content :
-*You can create 10 blocks of content list with filtering category
+* You can create 10 blocks of content list with filtering category
 
