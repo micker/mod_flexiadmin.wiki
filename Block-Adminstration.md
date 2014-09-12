@@ -1,4 +1,4 @@
-with FLEXI admin module you can display some content block
+in first tabs you can display some content block
 ##  Block list of content :
 * pending
 * revised
@@ -23,8 +23,13 @@ you can select type of block what you want display
 * trashed : display trashed item
 * user item : display item of user connected
 
-
-
+### Custom block :
+With this you can create your block of item with specific category (10 max)
+![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-custom-block-config.png)
+1. insert your name block
+2. select your category
+result
+![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-custom-block-result.png)
 
 
 
