@@ -14,6 +14,7 @@ with FLEXI admin module you can display some content block
 
 ### Display block options :
 ![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-block.png)
+
 you can select type of block what you want display
 * pending : display pending item
 * revised : display revised item
