@@ -1,7 +1,7 @@
 # Welcome to the mod_flexiadmin wiki!
 
 Admin module for flexicontent (joomla j3 only)
-
+![](http://com3elles.com/images/flexi-admin/flexi-admin.png)
 `Think to publish it in cpanel position after installation.`
 
 ## Action button to view management by tabs :
