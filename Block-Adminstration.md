@@ -25,10 +25,12 @@ you can select type of block what you want display
 
 ### Custom block :
 With this you can create your block of item with specific category (10 max)
-![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-custom-block-config.png)
+
+![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-custom-block-config2.png)
 1. insert your name block
 2. select your category
 result
+
 ![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-custom-block-result.png)
 
 
