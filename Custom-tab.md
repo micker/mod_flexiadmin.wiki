@@ -28,7 +28,7 @@ result
 you can create a link to editing specific item
 you need **id of item**
 
-![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-custombuttonedit-config2.png)
+![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-custombuttonedit-result2.png)
 
 result
 
