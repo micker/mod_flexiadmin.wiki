@@ -1,0 +1,1 @@
+With custom tabs you can create 3 type of button
