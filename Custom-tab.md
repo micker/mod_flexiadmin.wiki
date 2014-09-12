@@ -5,7 +5,7 @@ With custom tabs you can create 3 type of button
 
 ![](http://com3elles.com/images/flexi-admin/flexi-admin-custom-tabs.png)
 
-## custom tab name
+## Custom tab name
 you can manage tabs name
 ![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-customtabs-name.png)
 
@@ -22,9 +22,17 @@ result
 
 `to disable a button just empty button title`
 
+## Category link
+![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-custombuttoncategory-config.png)
 
+1. type your button name
+2. select your category
 
-## edit item
+result
+
+![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-custombuttoncategory-result.png)
+
+## Edit item
 you can create a link to editing specific item
 you need **id of item**
 
