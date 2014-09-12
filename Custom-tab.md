@@ -30,6 +30,9 @@ you need **id of item**
 
 ![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-custombuttonedit-result2.png)
 
+1. type your name button
+2. type your item id
+
 result
 
 ![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-custombuttonedit-result.png)
