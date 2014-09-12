@@ -23,7 +23,7 @@ result
 `to disable a button just empty button title`
 
 ## Category link
-![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-custombuttoncategory-config.png)
+![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-custombuttoncategory-config2.png)
 
 1. type your button name
 2. select your category
