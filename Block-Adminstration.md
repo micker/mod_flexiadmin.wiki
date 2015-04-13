@@ -23,6 +23,8 @@ you can select type of block what you want display
 * trashed : display trashed item
 * user item : display item of user connected
 
+you can fixe height of block => that display list of item with scrolling
+
 ### Custom block :
 With this you can create your block of item with specific category (10 max)
 
