@@ -33,5 +33,7 @@ Admin module for flexicontent (joomla j3 only)
 ## Custom Block list of content :
 * You can create 10 blocks of content list with filtering category
 
-
+## Free buttons :
+* 10 free buttons with custom url
+* bootstrap icons selector
 
