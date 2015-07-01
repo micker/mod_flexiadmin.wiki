@@ -27,6 +27,11 @@ you can fixe height of block => that display list of item with scrolling
 
 ### Custom block :
 With this you can create your block of item with specific category (10 max)
+You can add field display, just put name separate by coma 
+ex : namefield,namefield2
+
+![](http://com3elles.com/images/flexi-admin/flexiadmin-field.png)
+![](http://com3elles.com/images/flexi-field-admin.png)
 
 ![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-custom-block-config2.png)
 
