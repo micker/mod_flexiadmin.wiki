@@ -31,9 +31,7 @@ You can add field display, just put name separate by coma
 ex : namefield,namefield2
 
 ![](http://com3elles.com/images/flexi-admin/flexiadmin-field.png)
-![](http://com3elles.com/images/flexi-field-admin.png)
-
-![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-custom-block-config2.png)
+![](http://com3elles.com/images/flexi-admin/flexi-field-admin.png)
 
 1. insert your name block
 2. select your category
@@ -42,6 +40,5 @@ result
 ![](http://com3elles.com/images/flexi-admin/flexi-admin-admin-custom-block-result.png)
 
 `to disable a block just empty block title`
-
 
 
